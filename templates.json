@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "0.1",
+  "templates": {
+    "korean_drama_rain": {
+      "label": "韓劇雨夜",
+      "description": "辦公室 -> 霓虹雨夜 -> 車窗 -> 雨巷對望 -> 櫻花回憶 -> 破曉釋懷（對應企畫書第9章範例弧線）",
+      "acts": [
+        {
+          "name": "office", "labelZh": "辦公室",
+          "endRatio": 0.143,
+          "setting": "modern office at night, city lights outside the window, soft desk lamp glow",
+          "mood": "quiet longing, melancholic, cinematic soft light",
+          "shots": [
+            {"zh": "辦公室正面特寫", "en": "front close-up of the heroine sitting at her desk, lost in thought"},
+            {"zh": "辦公室窗邊凝望", "en": "the heroine standing by the office window, gazing at the rainy city"},
+            {"zh": "辦公室手碰雨窗", "en": "close-up of her hand gently touching the rain-streaked window glass"},
+            {"zh": "辦公室低頭沉思", "en": "medium shot of the heroine with her head bowed, deep in thought"},
+            {"zh": "辦公室夜景遠景", "en": "wide shot of the dim office with the heroine small against the glowing city window"}
+          ]
+        },
+        {
+          "name": "neon_rain_street", "labelZh": "霓虹雨夜街頭",
+          "endRatio": 0.343,
+          "setting": "rainy city street at night, colorful neon signs reflecting on wet asphalt, light rain falling",
+          "mood": "restrained emotion, urban loneliness, glossy neon reflections",
+          "shots": [
+            {"zh": "霓虹雨夜正面走路", "en": "the heroine walking toward camera under an umbrella through neon rain"},
+            {"zh": "霓虹雨夜副歌特寫", "en": "emotional close-up of the heroine's face lit by shifting neon colors, raindrops on her hair"},
+            {"zh": "霓虹雨夜回頭", "en": "the heroine glancing back over her shoulder on the rainy street"},
+            {"zh": "霓虹雨夜街角佇立", "en": "the heroine standing still at a neon-lit street corner as people blur past"},
+            {"zh": "霓虹雨夜遠景", "en": "wide shot of the tiny figure of the heroine on the vast rainy neon street"},
+            {"zh": "霓虹雨夜斑馬線前", "en": "the heroine waiting before a crosswalk, neon signals reflected in puddles"},
+            {"zh": "霓虹雨夜孤獨走遠", "en": "the heroine slowly walking away from camera into the rainy neon distance"}
+          ]
+        },
+        {
+          "name": "car_window", "labelZh": "車窗",
+          "endRatio": 0.486,
+          "setting": "inside a car at night, rain streaming down the window, blurred city lights passing outside",
+          "mood": "intimate sorrow, bokeh city lights, quiet tears",
+          "shots": [
+            {"zh": "車窗淚光特寫", "en": "close-up of the heroine's tearful eyes beside the rain-covered car window"},
+            {"zh": "車窗倒影", "en": "the heroine's reflection layered over passing city lights on the car window"},
+            {"zh": "車窗閉眼", "en": "the heroine leaning her head against the car window with eyes closed"},
+            {"zh": "車窗手碰玻璃", "en": "her fingertips gently pressed against the cold rainy car window"},
+            {"zh": "車內低頭看手機", "en": "the heroine looking down at her glowing phone screen in the dark car"}
+          ]
+        },
+        {
+          "name": "rain_alley_two", "labelZh": "雨巷對望",
+          "endRatio": 0.657,
+          "setting": "narrow old alley at night in the rain, warm street lamp, wet stone ground",
+          "mood": "bittersweet tension, one step apart, dreamlike rain",
+          "shots": [
+            {"zh": "雨夜巷口一步距離", "en": "the heroine and a man standing one step apart in the rainy alley, both silent"},
+            {"zh": "雨夜對望", "en": "the heroine gazing into the man's eyes under the street lamp in the rain"},
+            {"zh": "雨中手部快碰到", "en": "extreme close-up of their hands almost touching in the falling rain"},
+            {"zh": "男主背影遠離", "en": "the man's back walking away into the rain as the heroine watches"},
+            {"zh": "含淚目送", "en": "close-up of the heroine holding back tears while watching him leave"},
+            {"zh": "夢境感擁抱", "en": "soft dreamlike shot of the two embracing in slow rain, hazy glow"}
+          ]
+        },
+        {
+          "name": "cherry_blossom", "labelZh": "櫻花回憶",
+          "endRatio": 0.8,
+          "setting": "cherry blossom path in warm daylight, petals drifting in the breeze, nostalgic soft tones",
+          "mood": "warm memory, gentle happiness tinged with sadness, dreamy backlight",
+          "shots": [
+            {"zh": "櫻花抱書正面", "en": "the heroine holding a book to her chest, facing camera under cherry blossoms"},
+            {"zh": "櫻花花瓣飄落", "en": "pink petals drifting around the heroine as she looks up at the blossoms"},
+            {"zh": "櫻花微笑", "en": "close-up of the heroine's soft nostalgic smile in petal-filled light"},
+            {"zh": "櫻花回頭", "en": "the heroine turning back toward camera on the blossom path, hair catching the breeze"},
+            {"zh": "櫻花走遠", "en": "the heroine walking away down the cherry blossom path, petals falling"}
+          ]
+        },
+        {
+          "name": "dawn", "labelZh": "破曉",
+          "endRatio": 1.0,
+          "setting": "empty city street or rooftop at dawn, soft golden-blue morning light, rain has stopped",
+          "mood": "release and acceptance, serene, first light of morning",
+          "shots": [
+            {"zh": "破曉站立", "en": "the heroine standing alone as dawn light rises behind the skyline"},
+            {"zh": "破曉正面凝望", "en": "front medium shot of the heroine gazing into the morning light"},
+            {"zh": "破曉正面淡笑", "en": "close-up of the heroine's faint peaceful smile in golden dawn light"},
+            {"zh": "破曉轉身", "en": "the heroine slowly turning away from camera toward the sunrise"},
+            {"zh": "破曉走向晨光", "en": "the heroine walking toward the glowing morning light"},
+            {"zh": "破曉背影遠景", "en": "wide shot of the heroine's back silhouetted against the dawn sky"},
+            {"zh": "最終淡出感遠景", "en": "very wide final shot of the heroine tiny in the dawn cityscape, fading light"}
+          ]
+        }
+      ]
+    },
+    "city_pop": {
+      "label": "City Pop 夜色",
+      "description": "80s 復古都市夜色：頂樓 -> 夜駕 -> 霓虹酒吧 -> 濱海公路 -> 日出",
+      "acts": [
+        {
+          "name": "rooftop", "labelZh": "頂樓夜景",
+          "endRatio": 0.2,
+          "setting": "1980s retro city rooftop at night, purple and orange sky, glowing skyline",
+          "mood": "retro city pop, nostalgic, vaporwave palette",
+          "shots": [
+            {"zh": "頂樓正面特寫", "en": "front close-up of the heroine with wind in her hair on a retro rooftop"},
+            {"zh": "頂樓眺望城市", "en": "the heroine leaning on the rooftop railing gazing at the neon skyline"},
+            {"zh": "頂樓遠景", "en": "wide shot of the heroine small against a huge retro sunset skyline"}
+          ]
+        },
+        {
+          "name": "night_drive", "labelZh": "夜駕",
+          "endRatio": 0.45,
+          "setting": "driving a retro convertible on a night highway, streetlights streaking past",
+          "mood": "smooth, dreamy motion, warm sodium lights",
+          "shots": [
+            {"zh": "駕駛側臉", "en": "profile shot of the heroine driving, streetlights sweeping across her face"},
+            {"zh": "後視鏡凝望", "en": "the heroine's eyes reflected in the rear-view mirror"},
+            {"zh": "車窗外流光", "en": "the heroine resting her head by the window as light trails stream past"},
+            {"zh": "夜路遠景", "en": "wide shot of the retro car gliding along the glowing night highway"}
+          ]
+        },
+        {
+          "name": "neon_bar", "labelZh": "霓虹酒吧",
+          "endRatio": 0.7,
+          "setting": "retro neon bar interior, pink and blue neon glow, glass reflections",
+          "mood": "lonely glamour, saturated neon, soft haze",
+          "shots": [
+            {"zh": "吧檯特寫", "en": "close-up of the heroine at the neon bar counter, glass in hand"},
+            {"zh": "霓虹光影側臉", "en": "her profile bathed in shifting pink and blue neon light"},
+            {"zh": "舞池獨舞", "en": "the heroine swaying alone in the hazy neon dance floor light"},
+            {"zh": "酒吧窗邊", "en": "the heroine by the bar window watching the neon street outside"}
+          ]
+        },
+        {
+          "name": "coast_road", "labelZh": "濱海公路",
+          "endRatio": 0.88,
+          "setting": "coastal highway before dawn, ocean horizon, fading stars",
+          "mood": "freedom, wistful, deep blue hour",
+          "shots": [
+            {"zh": "海風吹髮", "en": "the heroine standing by the coast road, sea wind lifting her hair"},
+            {"zh": "望向海平線", "en": "medium shot of the heroine gazing at the dark ocean horizon"},
+            {"zh": "公路遠景", "en": "wide shot of the empty coastal highway curving toward the sea"}
+          ]
+        },
+        {
+          "name": "sunrise", "labelZh": "日出",
+          "endRatio": 1.0,
+          "setting": "sunrise over the ocean, golden light flooding the coast",
+          "mood": "hopeful release, warm gold, gentle wind",
+          "shots": [
+            {"zh": "日出正面", "en": "the heroine facing the rising sun with a soft smile"},
+            {"zh": "金光淡出遠景", "en": "very wide shot of the heroine silhouetted in golden sunrise light, final fade"}
+          ]
+        }
+      ]
+    },
+    "campus_memory": {
+      "label": "校園回憶",
+      "description": "教室 -> 走廊 -> 操場黃昏 -> 畢業離別 -> 舊地重遊",
+      "acts": [
+        {
+          "name": "classroom", "labelZh": "教室",
+          "endRatio": 0.2,
+          "setting": "sunlit classroom in the afternoon, dust motes in light beams, wooden desks",
+          "mood": "innocent nostalgia, warm film tones",
+          "shots": [
+            {"zh": "課桌特寫", "en": "close-up of the heroine at a wooden desk, chin resting on her hand"},
+            {"zh": "窗邊光斑", "en": "the heroine by the classroom window in dappled afternoon light"},
+            {"zh": "教室遠景", "en": "wide shot of the quiet sunlit classroom with the heroine alone"}
+          ]
+        },
+        {
+          "name": "corridor", "labelZh": "走廊",
+          "endRatio": 0.4,
+          "setting": "long school corridor with tall windows, golden light stripes on the floor",
+          "mood": "fleeting youth, soft footsteps, warm haze",
+          "shots": [
+            {"zh": "走廊回眸", "en": "the heroine glancing back in the long sunlit corridor"},
+            {"zh": "走廊逆光剪影", "en": "backlit silhouette of the heroine walking through the corridor"},
+            {"zh": "窗邊擦肩", "en": "the heroine and a boy passing each other by the tall corridor windows"}
+          ]
+        },
+        {
+          "name": "field_dusk", "labelZh": "操場黃昏",
+          "endRatio": 0.65,
+          "setting": "school sports field at dusk, orange sky, long shadows on the track",
+          "mood": "bittersweet golden hour, youthful ache",
+          "shots": [
+            {"zh": "操場看台並坐", "en": "the heroine and the boy sitting apart on the bleachers at dusk"},
+            {"zh": "黃昏奔跑", "en": "the heroine running along the track under the orange dusk sky"},
+            {"zh": "操場遠景", "en": "wide shot of two small figures on the vast dusk sports field"},
+            {"zh": "夕陽側臉", "en": "close-up of the heroine's profile glowing in the setting sun"}
+          ]
+        },
+        {
+          "name": "graduation", "labelZh": "畢業離別",
+          "endRatio": 0.85,
+          "setting": "school gate on graduation day, falling petals or confetti, students blurring past",
+          "mood": "farewell, held-back tears, tender",
+          "shots": [
+            {"zh": "校門告別", "en": "the heroine and the boy facing each other at the school gate, words unsaid"},
+            {"zh": "含淚微笑", "en": "close-up of the heroine smiling through tears, petals drifting"},
+            {"zh": "背影分別", "en": "the two walking away in opposite directions from the school gate"}
+          ]
+        },
+        {
+          "name": "revisit", "labelZh": "舊地重遊",
+          "endRatio": 1.0,
+          "setting": "the same school years later, empty and quiet, soft overcast light",
+          "mood": "gentle acceptance, memory and present overlapping",
+          "shots": [
+            {"zh": "舊教室門口", "en": "the grown heroine standing at the old classroom door, touching the frame"},
+            {"zh": "最終遠景淡出", "en": "very wide shot of the heroine alone on the empty school field, final fade"}
+          ]
+        }
+      ]
+    }
+  }
+}

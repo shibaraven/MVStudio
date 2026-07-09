@@ -1,0 +1,11 @@
+=== Keyframe 01 [0:00-0:10] ===
+Scene for lyric: 突然想起你 / 在這場雨裡. Keep the heroine exactly the same as the reference images: the same beautiful young East Asian woman, long dark auburn hair, fair skin, refined oval face, soft expressive eyes, natural makeup, slim attractive well-proportioned feminine figure, elegant and graceful mature charm. Preserve her identity, hairstyle, beauty, and body proportions. Do not change her into a different person. Photorealistic cinematic still, 16:9. No text, no subtitles, no watermark, no logo.
+Negative: cartoon, anime, text, subtitles, watermark, extra people, different face, changed age, changed hair color, distorted anatomy
+
+=== Keyframe 02 [0:10-0:20] ===
+Scene for lyric: 不能說的愛 / 還亮在心底. Keep the heroine exactly the same as the reference images: the same beautiful young East Asian woman, long dark auburn hair, fair skin, refined oval face, soft expressive eyes, natural makeup, slim attractive well-proportioned feminine figure, elegant and graceful mature charm. Preserve her identity, hairstyle, beauty, and body proportions. Do not change her into a different person. Photorealistic cinematic still, 16:9. No text, no subtitles, no watermark, no logo.
+Negative: cartoon, anime, text, subtitles, watermark, extra people, different face, changed age, changed hair color, distorted anatomy
+
+=== Keyframe 03 [0:20-0:26] ===
+Scene for lyric: 霓虹慢慢落在玻璃窗 / 像你眼裡閃過的慌張. Keep the heroine exactly the same as the reference images: the same beautiful young East Asian woman, long dark auburn hair, fair skin, refined oval face, soft expressive eyes, natural makeup, slim attractive well-proportioned feminine figure, elegant and graceful mature charm. Preserve her identity, hairstyle, beauty, and body proportions. Do not change her into a different person. Photorealistic cinematic still, 16:9. No text, no subtitles, no watermark, no logo.
+Negative: cartoon, anime, text, subtitles, watermark, extra people, different face, changed age, changed hair color, distorted anatomy

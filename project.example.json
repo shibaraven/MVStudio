@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.7",
+  "title": "測試曲",
+  "artist": "",
+  "durationSec": 26.0,
+  "aspectRatio": "16:9",
+  "fps": 30,
+  "clipSec": 10.0,
+  "clipCount": 3,
+  "lastClipSec": 6.0,
+  "style": "korean_drama_rain",
+  "identityPrompt": "Keep the heroine exactly the same as the reference images: the same beautiful young East Asian woman, long dark auburn hair, fair skin, refined oval face, soft expressive eyes, natural makeup, slim attractive well-proportioned feminine figure, elegant and graceful mature charm. Preserve her identity, hairstyle, beauty, and body proportions. Do not change her into a different person.",
+  "videoCommonBlock": "Use the corresponding keyframe image for this clip. Create a cinematic Korean drama style music video shot with subtle natural motion only. Silent video, no audio, no dialogue, no subtitles, no on-screen text, no watermark.",
+  "negativePrompt": "cartoon, anime, text, subtitles, watermark, extra people, different face, changed age, changed hair color, distorted anatomy",
+  "createdAt": "2026-07-09T00:00:00.000000+00:00"
+}

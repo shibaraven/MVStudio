@@ -1,0 +1,13 @@
+* text=auto
+
+*.bat text eol=crlf
+*.sln text eol=crlf
+*.cs text
+*.csproj text
+*.xaml text
+*.json text
+*.md text
+*.py text
+*.sql text
+*.csv text
+*.txt text

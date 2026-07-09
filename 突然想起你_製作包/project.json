@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.1",
+  "title": "突然想起你",
+  "artist": "",
+  "durationSec": 319.947,
+  "aspectRatio": "16:9",
+  "fps": 30,
+  "clipSec": 10.0,
+  "clipCount": 35,
+  "lastClipSec": 8.447,
+  "style": "korean_drama_rain",
+  "identityPrompt": "Keep the heroine exactly the same as the reference images: the same beautiful young East Asian woman, long dark auburn hair, fair skin, refined oval face, soft expressive eyes, natural makeup, slim attractive well-proportioned feminine figure, elegant and graceful mature charm. Preserve her identity, hairstyle, beauty, and body proportions. Do not change her into a different person.",
+  "videoCommonBlock": "Use the corresponding keyframe image for this clip. Create a cinematic Korean drama style music video shot with subtle natural motion only. Silent video, no audio, no dialogue, no subtitles, no on-screen text, no watermark.",
+  "negativePrompt": "cartoon, anime, text, subtitles, watermark, extra people, different face, changed age, changed hair color, distorted anatomy",
+  "createdAt": "2026-07-06T06:45:44.065466+00:00"
+}

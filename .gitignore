@@ -1,0 +1,51 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.rsuser
+
+# Build / publish output
+Debug/
+Release/
+publish/
+artifacts/
+
+# Python cache / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# AI MV Studio generated projects and render outputs
+Project_*/
+**/00_project/waveform.png
+**/00_project/audio_energy.csv
+**/00_project/beat_cuts.csv
+**/00_project/missing_report.txt
+**/06_output/
+**/07_media_sources/
+**/08_subtitles/*.ass
+**/08_subtitles/*.srt
+
+# Large media files should stay outside source control unless intentionally added.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
